@@ -1,0 +1,11 @@
+com\example\demo\controller\WeatherController.class
+com\example\demo\service\WeatherService.class
+com\example\demo\model\Climate.class
+com\example\demo\repository\ClimateRepository.class
+com\example\demo\IntershipApplication.class
+com\example\demo\controller\ClimateController.class
+com\example\demo\controller\CSVUploadController.class
+com\example\demo\service\ClimateService.class
+com\example\demo\repository\WeatherRepository.class
+com\example\demo\service\CSVProcessorService.class
+com\example\demo\model\Weather.class

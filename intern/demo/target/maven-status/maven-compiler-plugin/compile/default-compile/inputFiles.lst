@@ -1,0 +1,11 @@
+D:\intern\demo\src\main\java\com\example\demo\controller\ClimateController.java
+D:\intern\demo\src\main\java\com\example\demo\controller\CSVUploadController.java
+D:\intern\demo\src\main\java\com\example\demo\controller\WeatherController.java
+D:\intern\demo\src\main\java\com\example\demo\IntershipApplication.java
+D:\intern\demo\src\main\java\com\example\demo\model\Climate.java
+D:\intern\demo\src\main\java\com\example\demo\model\Weather.java
+D:\intern\demo\src\main\java\com\example\demo\repository\ClimateRepository.java
+D:\intern\demo\src\main\java\com\example\demo\repository\WeatherRepository.java
+D:\intern\demo\src\main\java\com\example\demo\service\ClimateService.java
+D:\intern\demo\src\main\java\com\example\demo\service\CSVProcessorService.java
+D:\intern\demo\src\main\java\com\example\demo\service\WeatherService.java
